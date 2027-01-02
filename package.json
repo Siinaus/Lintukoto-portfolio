@@ -27,6 +27,6 @@
     "http": "0.0.1-security",
     "jsonwebtoken": "^9.0.0",
     "mongodb": "^7.10.0",
-    "mongoose": "^9.13.4"
+    "mongoose": "^9.13.5"
   }
 }
